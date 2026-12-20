@@ -3,7 +3,7 @@
 
 package:
   name: r-emt
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 71f5b46ba7eeac7a6b76fc660371e3193ef3839426b06fca518155d3e82adf47
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
